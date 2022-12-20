@@ -40,6 +40,7 @@ kanban-plugin: basic
 - [ ] AWS Auditing <em>#RBR/AWS</em>
 - [ ] Qualys SaaS Solutions <em>#RBR/qualys</em> <br>	[ ] PCI ASV<br>	[ ] VMDR
 - [ ] gitHub Issues OWASP #OWASP<br>    [ ] [Issue 5 ](obsidian://shell-commands/?vault=studious-garbanzo&execute=262pfp9ome&_gh_repo1=rra-dev/studious-garbanzo&_gh_issue9=1)<br>    StrThreatModelPro.Counter.ASF.Auth.Psswd<br>    [ ] [Issue 4 ](obsidian://shell-commands/?vault=studious-garbanzo&execute=262pfp9ome&_gh_repo1=rra-dev/studious-garbanzo&_gh_issue9=1)<br>    StrThreatModelPro.Counter.ASF.Auth.Protocols<br>    [ ] [Issue 3 ](obsidian://shell-commands/?vault=studious-garbanzo&execute=262pfp9ome&_gh_repo1=rra-dev/studious-garbanzo&_gh_issue9=1)<br>    StrThreatModelPro.Rank.Over.RiskModels<br>    [ ] [Issue 2 ](obsidian://shell-commands/?vault=studious-garbanzo&execute=262pfp9ome&_gh_repo1=rra-dev/studious-garbanzo&_gh_issue9=2)<br>    StrThreatModelPro.Rank.Over.Methodologies<br>    [ ] [Issue 1 ](obsidian://shell-commands/?vault=studious-garbanzo&execute=262pfp9ome&_gh_repo1=rra-dev/studious-garbanzo&_gh_issue9=1)<br>    StrThreatModelPro.Decomp.Doc.ExitPoints
+- [ ] Convert HTML txt files to HTML+CSS and link to HTML Notes [Issue 25](https://github.com/rra-dev/studious-garbanzo/issues/25)
 
 
 ## Planning (5)
