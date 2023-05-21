@@ -61,6 +61,7 @@ kanban-plugin: basic
 - [ ] [[Honu|Honu Rebuild]]
 - [ ] [freeCodeCamp](fcc.md)
 - [ ] [Wiki Home](studious-garbanzo.wiki/Home.md)
+- [ ] [[actnews|News and Information Feeds]]
 
 
 ## Complete
