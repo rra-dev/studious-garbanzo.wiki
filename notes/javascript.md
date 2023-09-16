@@ -90,41 +90,45 @@ tags:
 > Start 
 > ### [Data Structures: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
 
-
+### 20230903 
+- Starting the JavaScript Algorithms and Data Structures class after a couple of months
+- 
 ## Operators
 
-| Operator | Description | Example
+
+| Operator | Description | Example |
 |:---:|:---|:---|
-| = | Assignment | `let x = 5;` |
-| + | Addition | `let x = 5;  let y = 2;  let z = x + y;` |
-| * | Multiplication | `let x = 5;  let y = 2; let z = x * y;` |
-| ** | Exponentiation | |
-| / | Division | |
-| % | Modulus (Division Remainder) | |
-| ++ | Increment | |
-| -- | Decrement | |
+| `=` | Assignment | `let x = 5;` |
+| `+` | Addition | `let x = 5;  let y = 2;  let z = x + y;` |
+| `*` | Multiplication | `let x = 5;  let y = 2; let z = x * y;` |
+| `**` | Exponentiation | |
+| `/` | Division | |
+| `%` | Modulus (Division Remainder) | |
+| `++` | Increment | |
+| `--` | Decrement | |
+
 
 | Assignment Operator | Example | Same As |
 |:---:|---|---|
-| = | x = y | x = y |
-| += | x += y | x = x + y |
-| -= | x -= y | x = x - y |
-| *= | x *= y | x = x * y |
-| /= | x /= y | x = x / y |
-| %= | x %= y | x = x % y |
-| **= | x **= y | x = x ** y |
+| `=` | `x = y` | `x = y` |
+| `+=` | `x += y` | `x = x + y` |
+| `-=` | `x -= y` | `x = x - y` |
+| `*=` | `x *= y` | `x = x * y` |
+| `/=` | `x /= y` | `x = x / y` |
+| `%=` | `x %= y` | `x = x % y` |
+| `**=` | `x **= y` | `x = x ** y` |
 
 | Comparison Operators | Description |
 |:---:|---|
-| == | equal to |
-| === | equal value and equal type |
-| != | not equal |
-| !== | not equal value or not equal type |
-| > | greater than |
-| < | less than |
-| >= | greater than or equal to |
-| <= | less than or equal to |
-| ? | ternary operator |
+| `==` | equal to |
+| `===` | equal value and equal type |
+| `!=` | not equal |
+| `!==` | not equal value or not equal type |
+| `>` | greater than |
+| `<` | less than |
+| `>=` | greater than or equal to |
+| `<=` | less than or equal to |
+| `?` | ternary operator |
 
 #### Ternary Operators
 [Conditional (ternary) operator (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
